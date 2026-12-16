@@ -1,3 +1,6 @@
+> [!NOTE]
+> This project is no longer actively maintained. It was built against [Claude Code 2.1.296 (grammar level 2)](spec/README.md) and remains available as-is on [GitHub](https://github.com/oliver-im/claude-workflows-viz) and [npm](https://www.npmjs.com/package/claude-workflows-viz).
+
 The following is 100% written by a human.
 
 > claude-workflows-viz is a Node CLI that converts a Claude Code workflow .js file into a diagram with execution steps and agent topology.
